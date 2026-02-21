@@ -1,0 +1,12 @@
+# Development dependencies
+setuptools>=45
+wheel
+twine
+
+# Type checking
+mypy>=1.0.0
+types-setuptools
+
+# Testing
+pytest>=7.0
+pytest-cov>=4.0
